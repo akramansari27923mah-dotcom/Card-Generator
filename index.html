@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add User Profile UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Add User Form -->
+  <div class="add-user-card">
+    <h2>Add New User</h2>
+    <form>
+      <div class="form-group">
+        <label for="profile-image">profile-image</label>
+        <input type="text" id="imageUrl" placeholder="Enter profile image" required>
+      </div>
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter full name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter email" required>
+      </div>
+       
+      <div class="form-group">
+        <label for="role">Role</label>
+        <select id="role" required>
+          <option selected disabled>Select role</option>
+          <option value="Admin">Admin</option>
+          <option value="Editor">Editor</option>
+          <option value="Viewer">Viewer</option>
+        </select>
+      </div>
+      <button type="submit">Add User</button>
+    </form>
+  </div>
+
+  <!-- Profile Card Example -->
+   <div class="cards">
+   
+   </div>
+  
+  <script src="index.js"></script>
+</body>
+</html>

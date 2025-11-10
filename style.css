@@ -1,0 +1,156 @@
+* {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #74ebd5, #9face6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 10px;
+    }
+
+    /* ---------- Add User Card ---------- */
+    .add-user-card {
+      background: #fff;
+      width: 350px;
+      padding: 25px 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .add-user-card h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: #444;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #6a11cb;
+      box-shadow: 0 0 5px rgba(106, 17, 203, 0.4);
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    /* ---------- Profile Card ---------- */
+    .profile-card {
+      background: #fff;
+      width: 320px;
+      padding: 25px 20px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile-card img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2575fc;
+      margin-bottom: 15px;
+    }
+
+    .profile-card h3 {
+      margin: 0;
+      color: #333;
+      font-size: 20px;
+    }
+
+    .profile-card p {
+      color: #555;
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    .profile-card .role {
+      display: inline-block;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 15px;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    /* subtle hover glow */
+    .profile-card:hover img {
+      box-shadow: 0 0 10px rgba(37, 117, 252, 0.4);
+    }
+
+    .buttons{
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .profile-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  width: 250px;
+  text-align: center;
+}
+button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.remove-btn {
+  background-color: #f44336;
+  color: white;
+}
+.edit-btn {
+  background-color: #2196f3;
+  color: white;
+}
